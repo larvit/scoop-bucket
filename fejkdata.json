@@ -1,19 +1,19 @@
 {
-    "version": "0.9.5",
+    "version": "0.10.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/larvit/fejkdata/releases/download/v0.9.5/fejkdata_0.9.5_windows_amd64.zip",
+            "url": "https://github.com/larvit/fejkdata/releases/download/v0.10.0/fejkdata_0.10.0_windows_amd64.zip",
             "bin": [
                 "fejkdata.exe"
             ],
-            "hash": "c2f8193057c5f354c648c7ef867445712a6c1a14619cd055a6baad79b7e0f874"
+            "hash": "256cc974a9bc296eecf2e2729cb6c160688f8f8a7c11b39f88318115fb555237"
         },
         "arm64": {
-            "url": "https://github.com/larvit/fejkdata/releases/download/v0.9.5/fejkdata_0.9.5_windows_arm64.zip",
+            "url": "https://github.com/larvit/fejkdata/releases/download/v0.10.0/fejkdata_0.10.0_windows_arm64.zip",
             "bin": [
                 "fejkdata.exe"
             ],
-            "hash": "8edf56fb18cbd64c78ad70552721354aa92c5e3174c7cd663c00312804860ccc"
+            "hash": "4c74b3a6252f579bbf6128932ed1a9ac28c54e1e362ae34b37a750c42276f371"
         }
     },
     "homepage": "https://github.com/larvit/fejkdata",
